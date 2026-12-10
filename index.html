@@ -1,0 +1,570 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="デザインとテクノロジーで、新しい可能性を形にする。">
+    <meta name="theme-color" content="#fafafa">
+
+    <title>FORMA — Design for tomorrow.</title>
+
+    <!--
+        FORMAは仮のブランド名です。
+        実績紹介はサンプルコンテンツです。
+        お問い合わせフォームの送信機能は未接続です。
+    -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+
+            <a href="#" class="logo" aria-label="FORMA ホーム">
+                <svg class="logo-symbol" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                    <path d="M3 3H29L16 16H3V3Z" fill="currentColor"/>
+                    <path d="M3 19H13L3 29V19Z" fill="currentColor"/>
+                </svg>
+                FORMA<span>.</span>
+            </a>
+
+            <nav class="navigation" id="navigation" aria-label="メインナビゲーション">
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="theme-toggle icon-button" id="theme-toggle" type="button" aria-label="テーマを切り替える">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2 9 9 0 1 0 20.8 14.2Z"/>
+                    </svg>
+                </button>
+
+                <a href="#contact" class="button button-primary header-cta">
+                    Get in touch
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+                <button class="menu-toggle icon-button" id="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navigation">
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+
+        <section class="hero" id="about">
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        INDEPENDENT DIGITAL STUDIO
+                    </div>
+
+                    <h1>
+                        Design for<br>
+                        <span class="muted-heading">tomorrow.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        デザインとテクノロジーで、新しい可能性を形にする。<br class="desktop-break">
+                        本質を見つめ、より良いデジタル体験を創造します。
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#work" class="button button-primary button-large">
+                            プロジェクトを見る
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                        <a href="#features" class="button button-secondary button-large">
+                            私たちについて
+                            <span aria-hidden="true">↓</span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="visual-grid"></div>
+
+                    <div class="visual-top">
+                        <span>FORMA®</span>
+                        <span>DESIGN SYSTEM / 001</span>
+                    </div>
+
+                    <div class="visual-art" aria-hidden="true">
+                        <svg viewBox="0 0 800 400" fill="none">
+                            <defs>
+                                <linearGradient id="surface" x1="200" y1="0" x2="600" y2="400" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#eeeeee"/>
+                                    <stop offset="1" stop-color="#555555"/>
+                                </linearGradient>
+                                <linearGradient id="surface-dark" x1="300" y1="0" x2="600" y2="400" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#888888"/>
+                                    <stop offset="1" stop-color="#222222"/>
+                                </linearGradient>
+                            </defs>
+
+                            <g transform="translate(400 200)">
+                                <ellipse rx="300" ry="120" stroke="#777" stroke-opacity=".2" transform="rotate(-25)"/>
+                                <ellipse rx="270" ry="155" stroke="#777" stroke-opacity=".2" transform="rotate(25)"/>
+                                <circle r="175" stroke="#777" stroke-opacity=".2"/>
+
+                                <path d="M-155 -85 L15 -175 L155 -95 L-15 -5 Z" fill="url(#surface)"/>
+                                <path d="M-155 -85 L-15 -5 L-15 175 L-155 95 Z" fill="#b0b0b0"/>
+                                <path d="M-15 -5 L155 -95 L155 85 L-15 175 Z" fill="url(#surface-dark)"/>
+
+                                <path d="M-155 -85 L-15 -5 L155 -95" stroke="#eee" stroke-opacity=".65"/>
+                                <path d="M-15 -5 V175" stroke="#ddd" stroke-opacity=".4"/>
+
+                                <path d="M-85 -122 L55 -42 V138" stroke="#fff" stroke-opacity=".15"/>
+                                <path d="M-155 5 L-15 85 L155 -5" stroke="#fff" stroke-opacity=".15"/>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="visual-bottom">
+                        <div>
+                            <span class="visual-caption">FIGURE 01</span>
+                            <p>Form follows purpose.</p>
+                        </div>
+                        <span class="visual-index">01 — 03</span>
+                    </div>
+
+                </div>
+
+                <div class="hero-footnote">
+                    <span>THOUGHTFULLY DESIGNED. PURPOSEFULLY BUILT.</span>
+                    <a href="#features">SCROLL TO EXPLORE ↓</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Features -->
+
+        <section class="section features" id="features">
+            <div class="container">
+
+                <div class="section-label">
+                    <span>01</span>
+                    OUR APPROACH
+                </div>
+
+                <div class="section-heading split-heading">
+                    <h2>
+                        Less noise.<br>
+                        <span class="muted-heading">More meaning.</span>
+                    </h2>
+
+                    <p>
+                        複雑なものを、シンプルに。
+                        見た目の美しさだけではなく、使いやすさと
+                        本質的な価値を追求します。
+                    </p>
+                </div>
+
+                <div class="feature-list">
+
+                    <article class="feature-row">
+                        <span class="feature-number">01 /</span>
+
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <rect x="7" y="7" width="34" height="34"/>
+                                <circle cx="24" cy="24" r="17"/>
+                                <path d="M7 24h34M24 7v34"/>
+                            </svg>
+                        </div>
+
+                        <div class="feature-title">
+                            <h3>Design with intent.</h3>
+                            <span>デザイン</span>
+                        </div>
+
+                        <p>
+                            一つひとつの要素に意味を持たせ、
+                            直感的で洗練されたインターフェースを設計します。
+                        </p>
+
+                        <span class="feature-arrow" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="feature-row">
+                        <span class="feature-number">02 /</span>
+
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <path d="M17 12L5 24l12 12M31 12l12 12-12 12M28 7l-8 34"/>
+                            </svg>
+                        </div>
+
+                        <div class="feature-title">
+                            <h3>Built to perform.</h3>
+                            <span>テクノロジー</span>
+                        </div>
+
+                        <p>
+                            軽量で柔軟な設計により、
+                            あらゆるデバイスで快適な体験を実現します。
+                        </p>
+
+                        <span class="feature-arrow" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="feature-row">
+                        <span class="feature-number">03 /</span>
+
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <circle cx="24" cy="24" r="18"/>
+                                <ellipse cx="24" cy="24" rx="8" ry="18"/>
+                                <path d="M6 24h36M10 14h28M10 34h28"/>
+                            </svg>
+                        </div>
+
+                        <div class="feature-title">
+                            <h3>Made for everyone.</h3>
+                            <span>ユーザー体験</span>
+                        </div>
+
+                        <p>
+                            多様なユーザーの視点を取り入れ、
+                            誰もが自然に使えるデジタル体験を目指します。
+                        </p>
+
+                        <span class="feature-arrow" aria-hidden="true">↗</span>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Selected Work -->
+
+        <section class="section work" id="work">
+            <div class="container">
+
+                <div class="section-label">
+                    <span>02</span>
+                    SELECTED CONCEPTS
+                </div>
+
+                <div class="section-heading split-heading">
+                    <h2>Selected work<span class="muted-heading">.</span></h2>
+                    <p>
+                        アイデアからインターフェースへ。
+                        私たちのデザイン思想を表現したコンセプトプロジェクト。
+                    </p>
+                </div>
+
+                <div class="projects">
+
+                    <article class="project project-featured">
+
+                        <div class="project-preview preview-dashboard">
+
+                            <div class="preview-label">01 — DIGITAL PRODUCT</div>
+
+                            <div class="dashboard">
+
+                                <aside class="dashboard-sidebar">
+                                    <div class="dashboard-logo">N<span>.</span></div>
+                                    <div class="mock-nav active">Overview</div>
+                                    <div class="mock-nav">Analytics</div>
+                                    <div class="mock-nav">Projects</div>
+                                    <div class="mock-nav">Settings</div>
+                                </aside>
+
+                                <div class="dashboard-main">
+
+                                    <div class="dashboard-top">
+                                        <div>
+                                            <span>WORKSPACE</span>
+                                            <h3>Overview</h3>
+                                        </div>
+                                        <div class="mock-avatar">N</div>
+                                    </div>
+
+                                    <div class="dashboard-metrics">
+                                        <div>
+                                            <span>Total activity</span>
+                                            <strong>24,680</strong>
+                                            <small>↗ 12.8%</small>
+                                        </div>
+                                        <div>
+                                            <span>Active projects</span>
+                                            <strong>128</strong>
+                                            <small>↗ 8.2%</small>
+                                        </div>
+                                    </div>
+
+                                    <div class="dashboard-chart">
+                                        <div class="chart-heading">
+                                            <strong>Performance</strong>
+                                            <span>Last 7 days</span>
+                                        </div>
+
+                                        <svg viewBox="0 0 400 130" preserveAspectRatio="none" aria-hidden="true">
+                                            <defs>
+                                                <linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop stop-color="#47785e" stop-opacity=".18"/>
+                                                    <stop offset="1" stop-color="#47785e" stop-opacity="0"/>
+                                                </linearGradient>
+                                            </defs>
+                                            <path d="M0 25H400M0 60H400M0 95H400" stroke="#d7ddd8" stroke-dasharray="4 4"/>
+                                            <path d="M0 108C30 100 42 68 70 78S120 96 150 55 195 66 220 45 260 65 285 30 350 47 400 8V130H0Z" fill="url(#chart-fill)"/>
+                                            <path d="M0 108C30 100 42 68 70 78S120 96 150 55 195 66 220 45 260 65 285 30 350 47 400 8" fill="none" stroke="#47785e" stroke-width="2.5"/>
+                                        </svg>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-info">
+                            <div>
+                                <h3>North — Analytics Platform</h3>
+                                <p>Product Design / Dashboard / UI System</p>
+                            </div>
+                            <span class="project-tag">Concept</span>
+                        </div>
+
+                    </article>
+
+                    <article class="project">
+
+                        <div class="project-preview preview-editorial">
+
+                            <div class="preview-label">02 — BRAND EXPERIENCE</div>
+
+                            <div class="editorial-art">
+                                <div class="editorial-top">
+                                    <span>OBJECTS®</span>
+                                    <span>VOL. 01</span>
+                                </div>
+
+                                <div class="editorial-object"></div>
+
+                                <div class="editorial-text">
+                                    Objects<br>
+                                    in silence.
+                                </div>
+
+                                <div class="editorial-bottom">
+                                    A STUDY IN SIMPLICITY.
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="project-info">
+                            <div>
+                                <h3>Objects — Visual Identity</h3>
+                                <p>Art Direction / Branding</p>
+                            </div>
+                            <span class="project-tag">Concept</span>
+                        </div>
+
+                    </article>
+
+                    <article class="project">
+
+                        <div class="project-preview preview-mobile">
+
+                            <div class="preview-label">03 — MOBILE EXPERIENCE</div>
+
+                            <div class="phone">
+
+                                <div class="phone-island"></div>
+
+                                <div class="phone-header">
+                                    <span>MONDAY, MAY 18</span>
+                                    <h3>Make space<br>for focus.</h3>
+                                </div>
+
+                                <div class="focus-circle">
+                                    <span>FOCUS SESSION</span>
+                                    <strong>25:00</strong>
+                                    <small>Time for yourself.</small>
+                                </div>
+
+                                <div class="phone-button">Begin session</div>
+
+                                <div class="phone-footer">
+                                    <span>Today</span>
+                                    <span>Insights</span>
+                                    <span>Profile</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-info">
+                            <div>
+                                <h3>Still — Focus App</h3>
+                                <p>Mobile App / UX Design</p>
+                            </div>
+                            <span class="project-tag">Concept</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+
+        <section class="section contact" id="contact">
+            <div class="container">
+
+                <div class="section-label">
+                    <span>03</span>
+                    GET IN TOUCH
+                </div>
+
+                <div class="contact-layout">
+
+                    <div class="contact-copy">
+
+                        <h2>
+                            Let's build<br>
+                            something<br>
+                            <span class="muted-heading">meaningful.</span>
+                        </h2>
+
+                        <p>
+                            新しいアイデアやプロジェクトについて、
+                            ぜひお聞かせください。
+                        </p>
+
+                        <div class="contact-note">
+                            <span class="status-dot"></span>
+                            Open to new possibilities.
+                        </div>
+
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+
+                        <div class="form-group">
+                            <label for="name">お名前</label>
+                            <input type="text" id="name" name="name" placeholder="山田 太郎" autocomplete="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">メールアドレス</label>
+                            <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">お問い合わせ種別</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>選択してください</option>
+                                <option value="design">デザインについて</option>
+                                <option value="development">Web開発について</option>
+                                <option value="collaboration">共同プロジェクトについて</option>
+                                <option value="other">その他</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">お問い合わせ内容</label>
+                            <textarea id="message" name="message" rows="5" placeholder="プロジェクトについてお聞かせください。" required></textarea>
+                        </div>
+
+                        <button type="submit" class="button button-primary button-large submit-button">
+                            お問い合わせ内容を確認
+                            <span aria-hidden="true">↗</span>
+                        </button>
+
+                        <p class="form-note" id="form-status" role="status">
+                            このフォームはデモです。入力内容は外部に送信されません。
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg class="logo-symbol" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                            <path d="M3 3H29L16 16H3V3Z" fill="currentColor"/>
+                            <path d="M3 19H13L3 29V19Z" fill="currentColor"/>
+                        </svg>
+                        FORMA<span>.</span>
+                    </a>
+                    <p>Thoughtfully designed.<br>Purposefully built.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div>
+                        <h3>Explore</h3>
+                        <a href="#about">About</a>
+                        <a href="#features">Features</a>
+                        <a href="#work">Work</a>
+                    </div>
+                    <div>
+                        <h3>Connect</h3>
+                        <a href="#contact">Contact</a>
+                        <a href="#header">Back to top ↑</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year">2026</span> FORMA.</span>
+                <span>Designed with intention.</span>
+                <button class="footer-theme" id="footer-theme" type="button">
+                    <span class="theme-indicator"></span>
+                    <span id="theme-label">System theme</span>
+                </button>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
